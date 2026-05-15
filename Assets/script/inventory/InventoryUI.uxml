@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="InventoryWindow" style="flex-grow: 1; background-color: rgba(67, 66, 66, 0.44); bottom: 0; top: 565px; left: 370px; right: 0; align-items: center; justify-content: space-around; position: relative; height: 100px; width: 500px; padding-left: 0; padding-right: 0; margin-right: 75px; margin-left: 14px; aspect-ratio: auto; margin-top: 50px; margin-bottom: 50px; padding-top: 0; padding-bottom: 0; flex-direction: column; align-content: center; opacity: 1;">
+        <ui:VisualElement name="SlotContainer" style="flex-grow: 1; flex-direction: row; flex-wrap: wrap; width: auto; height: auto; margin-top: 0; margin-right: 0; margin-bottom: 20px; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; bottom: 0; position: relative; left: 0; top: 17.5px; right: 0; aspect-ratio: auto; transform-origin: center;"/>
+    </ui:VisualElement>
+</ui:UXML>
